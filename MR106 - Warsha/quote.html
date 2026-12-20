@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>طلب عرض سعر | ورشة</title>
+<meta name="description" content="اطلب عرض سعر من ورشة: اكتب البند والخامة والمقاسات والكمية، وهنرد في 24 ساعة.">
+<meta name="theme-color" content="#161A1D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23161A1D'/><path d='M8 24l6-14M14 24l6-14M20 24l6-14' stroke='%23F59E0B' stroke-width='2.6' stroke-linecap='round'/></svg>">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">و</span><span>ورشة<small>Warsha · Metal Works</small></span></a>
+    <nav class="nav-links"><a href="capabilities.html">القدرات</a><a href="projects.html">أعمالنا</a><a href="index.html#pricing">التسعير</a><a href="quote.html" aria-current="page">طلب عرض سعر</a></nav>
+  </div>
+</header>
+<main class="section">
+  <div class="container grid grid-2" style="gap:28px;align-items:start">
+    <div>
+      <span class="eyebrow">رد في ٢٤ ساعة عمل</span>
+      <h1 style="margin-top:12px;font-size:clamp(1.8rem,1.5rem + 1.7vw,2.6rem)">طلب عرض سعر</h1>
+      <p class="lead" style="margin-top:10px">كل ما التفاصيل تبقى أدق، السعر يبقى أقرب للنهائي. لو عندك ملف رسم ابعته على واتساب وأشِر لرقم الطلب.</p>
+      <form class="form" style="margin-top:22px" onsubmit="event.preventDefault();this.querySelector('.ok').hidden=false;">
+        <div class="form-row">
+          <div class="field"><label for="n">الاسم</label><input id="n" type="text" placeholder="الاسم بالكامل" required></div>
+          <div class="field"><label for="co">الشركة (اختياري)</label><input id="co" type="text" placeholder="اسم الشركة"></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="p">الموبايل / واتساب</label><input id="p" type="tel" dir="ltr" placeholder="01xxxxxxxxx" required></div>
+          <div class="field"><label for="m">البريد</label><input id="m" type="email" dir="ltr" placeholder="name@company.com"></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="kind">نوع الشغل</label><select id="kind"><option>قص ليزر</option><option>ثني</option><option>لحام وتجميع</option><option>درابزين</option><option>بوابة / سور</option><option>ستاندات وأثاث معدني</option><option>هيكل معدني</option><option>تشطيب (بودرة/جلفنة)</option></select></div>
+          <div class="field"><label for="mat">الخامة</label><select id="mat"><option>حديد أسود</option><option>أستانلس ٣٠٤</option><option>أستانلس ٣١٦</option><option>ألومنيوم</option><option>مجلفن</option><option>مش متأكد</option></select></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="qty">الكمية</label><input id="qty" type="text" placeholder="مثال: ٤٨ متر / ٢٢ وحدة" ></div>
+          <div class="field"><label for="when">محتاج التسليم إمتى؟</label><select id="when"><option>مش مستعجل</option><option>خلال أسبوع</option><option>خلال ١٠ أيام</option><option>تاريخ محدد</option></select></div>
+        </div>
+        <div class="field"><label for="spec">المقاسات والتفاصيل</label><textarea id="spec" rows="5" placeholder="مثال: درابزين سلم ١٢ درجة، ارتفاع ١٠٠ سم، زجاج ١٠ مم، قاعدة مخفية، تشطيب أستانلس مصنفر."></textarea>
+          <span class="hint">لو عندك رسم، ابعته على واتساب وأشِر لرقم الطلب في الفورم.</span></div>
+        <button class="btn btn-amber" type="submit">ابعت الطلب</button>
+        <p class="ok small" hidden style="color:var(--amber);font-weight:700">وصلنا طلبك. هنجهّز عرض السعر ونبعتلك على الواتساب في ٢٤ ساعة عمل.</p>
+      </form>
+    </div>
+    <aside style="display:grid;gap:16px">
+      <div class="cap"><h3>الورشة</h3><p>العاشر من رمضان، منطقة A1، قطعة ٢٤ — بوابة ٣.</p><p style="margin-top:8px" class="mono" dir="ltr">0155 500 0111</p><p>orders@warsha.works</p></div>
+      <div class="cap" id="visit"><h3>زيارة الورشة</h3><p>السبت – الخميس، ٨ ص – ٥ م. لو عايز تشوف ماكينة شغالة أو عينة تشطيب، كلّمنا قبلها بساعة.</p></div>
+      <div class="cap"><h3>قبل ما تبعت</h3><p>جهّز: المقاسات النهائية، الخامة المطلوبة، التشطيب، والكمية. لو في تركيب، ابعت صور المكان.</p></div>
+      <div class="cap"><h3>الدفع</h3><p>٥٠٪ مقدم مع أمر التشغيل، والباقي عند التسليم. تحويل بنكي أو شيك باسم الورشة.</p></div>
+    </aside>
+  </div>
+</main>
+<footer class="site-footer"><div class="container footer-bottom" style="border:0;margin:0;padding:0"><span>© 2026 ورشة — ديمو عرض من Nexora. الفورم توضيحي.</span><a href="index.html">رجوع للرئيسية</a></div></footer>
+</body>
+</html>

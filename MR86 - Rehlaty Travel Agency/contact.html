@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>احجز رحلتك | رحلتي</title>
+<meta name="description" content="احجز رحلة مع رحلتي: اختار الوجهة والتواريخ وعدد المسافرين، ونرد عليك بعرض سعر نهائي.">
+<meta name="theme-color" content="#0EA5E9">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230EA5E9'/><path d='M6 22l6-9 4 5 3-4 7 8z' fill='white'/><circle cx='23' cy='9' r='3' fill='%23FDBA74'/></svg>">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 20l5-8 3.5 4.5L15 11l6 9z"/><circle cx="17.5" cy="6.5" r="2.2"/></svg></span><span>رحلتي<small>Rehlaty Travel</small></span></a>
+    <nav class="nav-links"><a href="destinations.html">الوجهات</a><a href="packages.html">البرامج</a><a href="contact.html" aria-current="page">احجز</a></nav>
+  </div>
+</header>
+<main class="section">
+  <div class="container grid grid-2" style="gap:28px;align-items:start">
+    <div>
+      <span class="eyebrow">رد في ١٥ دقيقة</span>
+      <h1 style="margin-top:12px;font-size:clamp(1.7rem,1.4rem + 1.6vw,2.4rem)">قولنا تفاصيل رحلتك</h1>
+      <p class="lead" style="margin-top:10px">ابعت الطلب وهنرد بعرض سعر نهائي مكتوب فيه المشمول وغير المشمول، ومواعيد الدفع.</p>
+      <form class="form" style="margin-top:22px" onsubmit="event.preventDefault();this.querySelector('.ok').hidden=false;">
+        <div class="form-row">
+          <div class="field"><label for="n">الاسم</label><input id="n" type="text" placeholder="الاسم بالكامل" required></div>
+          <div class="field"><label for="p">الموبايل / واتساب</label><input id="p" type="tel" dir="ltr" placeholder="01xxxxxxxxx" required></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="d">الوجهة</label><select id="d"><option>أسوان</option><option>الأقصر</option><option>شرم الشيخ</option><option>الغردقة</option><option>دهب</option><option>مرسى علم</option><option>إسطنبول</option><option>جورجيا</option><option>وجهة أخرى</option></select></div>
+          <div class="field"><label for="g">عدد المسافرين</label><select id="g"><option>شخص واحد</option><option>شخصين</option><option>٣ – ٤ أفراد</option><option>٥ – ٨ أفراد</option><option>أكثر من ٨</option></select></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="from">تاريخ السفر</label><input id="from" type="date"></div>
+          <div class="field"><label for="nights">عدد الليالي</label><select id="nights"><option>٢ – ٣ ليالي</option><option>٤ – ٥ ليالي</option><option>٦ – ٨ ليالي</option><option>مش محدّد</option></select></div>
+        </div>
+        <div class="field"><label for="msg">ملاحظات</label><textarea id="msg" rows="4" placeholder="مثال: عيلة فيها طفل ٤ سنين، ونفضّل فندق قريب من البحر."></textarea>
+          <span class="hint">لو عندك ميزانية محددة، اكتبها وهنرشح اللي يناسبها.</span></div>
+        <button class="btn btn-sun" type="submit">ابعت طلب الحجز</button>
+        <p class="ok small" hidden style="color:var(--ok);font-weight:700">وصلنا طلبك. هنتواصل معاك على نفس الرقم بعرض السعر.</p>
+      </form>
+    </div>
+    <aside style="display:grid;gap:14px">
+      <div class="why"><h3>المكتب</h3><p>٥ ش. البطل أحمد عبد العزيز، المهندسين، الجيزة — الدور الرابع.</p></div>
+      <div class="why"><h3>واتساب</h3><p dir="ltr" style="font-weight:800;color:var(--deep)">0111 234 5678</p><p>من ٩ ص لـ ١٠ م، طول أيام الأسبوع.</p></div>
+      <div class="why"><h3>الدفع</h3><p>٣٠٪ عند تأكيد الحجز، والباقي على دفعتين. تحويل بنكي أو فودافون كاش أو فيزا.</p></div>
+      <div class="why"><h3>الإلغاء</h3><p>قبل ١٤ يوم: استرداد ٧٠٪. قبل ٧ أيام: ٥٠٪. تحويل الاسم بدون رسوم قبل ٥ أيام.</p></div>
+    </aside>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-bottom" style="border:0;margin:0;padding:0"><span>© 2026 رحلتي — ديمو عرض من Nexora. الفورم توضيحي.</span><a href="index.html">رجوع للرئيسية</a></div>
+</footer>
+</body>
+</html>

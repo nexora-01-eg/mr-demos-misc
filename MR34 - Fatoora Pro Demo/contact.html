@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ابدأ التجربة | فاتورة برو</title>
+<meta name="description" content="ابدأ تجربة فاتورة برو 30 يوم مجانًا، أو اطلب عرض لمكتب المحاسبة الخاص بك.">
+<meta name="theme-color" content="#060B18">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2322C55E'/><path d='M11 9h10M11 14h10M11 19h6' stroke='%2306140A' stroke-width='2.4' stroke-linecap='round'/></svg>">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">ف</span><span>فاتورة برو<small>Fatoora Pro</small></span></a>
+    <nav class="nav-links"><a href="features.html">المميزات</a><a href="index.html#pricing">الأسعار</a><a href="dashboard.html">الديمو</a><a href="contact.html" aria-current="page">تواصل</a></nav>
+  </div>
+</header>
+<main class="section">
+  <div class="container grid grid-2" style="gap:30px;align-items:start">
+    <div>
+      <span class="kicker"><i></i> رد في نفس يوم العمل</span>
+      <h1 style="font-size:clamp(1.7rem,1.4rem + 1.6vw,2.4rem);margin-top:12px">ابدأ تجربة ٣٠ يوم</h1>
+      <p class="lead" style="margin-top:10px">قولنا نشاطك وعدد فواتيرك في الشهر، وإحنا نجهّزلك الحساب ونستورد عملاءك وأصنافك قبل أول استخدام.</p>
+      <form class="form" style="margin-top:22px" onsubmit="event.preventDefault();this.querySelector('.ok').hidden=false;">
+        <div class="form-row">
+          <div class="field"><label for="n">الاسم</label><input id="n" type="text" placeholder="الاسم بالكامل" required></div>
+          <div class="field"><label for="c">اسم النشاط</label><input id="c" type="text" placeholder="مثال: دلتا للتوريدات" required></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="p">الموبايل / واتساب</label><input id="p" type="tel" dir="ltr" placeholder="01xxxxxxxxx" required></div>
+          <div class="field"><label for="m">البريد</label><input id="m" type="email" dir="ltr" placeholder="name@company.com"></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="inv">فواتير في الشهر</label><select id="inv"><option>أقل من ٢٠</option><option>٢٠ – ٧٠</option><option>٧٠ – ٢٠٠</option><option>أكتر من ٢٠٠</option></select></div>
+          <div class="field"><label for="type">نوع النشاط</label><select id="type"><option>تجارة وتوريد</option><option>خدمات ووكالة</option><option>مقاولات</option><option>مكتب محاسبة</option><option>أخرى</option></select></div>
+        </div>
+        <div class="field"><label for="msg">عايز تنقل إيه من نظامك القديم؟</label><textarea id="msg" rows="4" placeholder="مثال: عندي ٨٠ عميل وملف إكسيل بالفواتير القديمة."></textarea></div>
+        <button class="btn btn-primary" type="submit">ابدأ التجربة</button>
+        <p class="ok small" hidden style="color:var(--green);font-weight:600">وصلنا طلبك. هنجهّز الحساب ونبعتلك بيانات الدخول على الواتساب.</p>
+      </form>
+    </div>
+    <aside style="display:grid;gap:14px">
+      <div class="card"><h3>مكتب محاسبة؟</h3><p>الخطة الكبيرة بتخليك تدير حتى ١٠ شركات تحت حساب واحد، بتقارير منفصلة لكل عميل وتصدير محاسبي.</p><a class="btn btn-ghost btn-sm" style="margin-top:12px" href="features.html">تفاصيل الخطة</a></div>
+      <div class="card"><h3>الدعم</h3><p>واتساب من ٩ ص لـ ٦ م، ومكالمة تركيب أول مرة مجانًا.</p><p style="margin-top:8px" dir="ltr"><b>0100 098 7654</b></p><p>hello@fatoorapro.eg</p></div>
+      <div class="card"><h3>أسئلة سريعة</h3>
+        <p class="small muted">الأسعار بالجنيه المصري شاملًا الدعم والتحديثات. الإلغاء من الإعدادات بدون مكالمة.</p>
+      </div>
+    </aside>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-bottom" style="border:0;margin:0;padding:0"><span>© 2026 فاتورة برو — ديمو عرض من Nexora. الفورم توضيحي.</span><a href="index.html">رجوع للموقع</a></div>
+</footer>
+</body>
+</html>

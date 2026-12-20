@@ -1,28 +1,268 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nuzul Hotel - demo</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter',sans-serif;background:#0a0a0a;color:#e0e0e0;min-height:100vh;display:flex;align-items:center;justify-content:center}
-.hero{text-align:center;padding:60px 40px;max-width:650px}
-.badge{display:inline-block;padding:6px 18px;border-radius:20px;font-size:0.8em;font-weight:600;background:#818cf822;color:#818cf8;border:1px solid #818cf844;margin-bottom:28px}
-h1{font-size:2.4em;font-weight:700;color:#fff;margin-bottom:16px}
-p{color:#9a9a9a;font-size:1.1em;line-height:1.7;margin-bottom:40px}
-.status{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border-radius:12px;background:#1a1a1a;border:1px solid #2e2e2e;font-size:0.9em;color:#6b6b6b}
-.dot{width:8px;height:8px;border-radius:50%;background:#fbbf24;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نُزُل النيل — بيت ضيافة بوتيك في أسوان | ١٢ غرفة على النهر</title>
+<meta name="description" content="نُزُل النيل: بيت ضيافة بوتيك في أسوان على كورنيش النيل، 12 غرفة، مطعم نوبي، ورحلات فلوكة خاصة. أسعار من 3,200 ج.م لليلة.">
+<meta name="theme-color" content="#FAF6EF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Almarai:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23211C18'/><path d='M8 24V14a8 8 0 0 1 16 0v10' stroke='%23C2652F' stroke-width='2' fill='none'/><path d='M6 24h20' stroke='%23C2652F' stroke-width='2'/></svg>">
 </head>
 <body>
-<div class="hero">
-<div class="badge">فنادق</div>
-<h1>Nuzul Hotel</h1>
-<p>نزل حجز فنادق وغرف</p>
-<div class="status"><span class="dot"></span> Coming Soon</div>
-</div>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><b>نُزُل</b><small>Nuzul · Aswan</small></a>
+    <nav class="nav-links" aria-label="التنقل الرئيسي">
+      <a href="rooms.html">الغرف</a>
+      <a href="experience.html">الإقامة والتجارب</a>
+      <a href="index.html#dining">المطعم</a>
+      <a href="index.html#story">عن النُزُل</a>
+      <a href="booking.html">الحجز</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-line btn-sm ghost" href="tel:+20971234567" dir="ltr">+20 97 123 4567</a>
+      <a class="btn btn-terra btn-sm" href="booking.html">تحقّق من التوفر</a>
+      <button class="menu-toggle" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="القائمة">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="rooms.html">الغرف</a><a href="experience.html">الإقامة والتجارب</a><a href="index.html#dining">المطعم</a><a href="index.html#story">عن النُزُل</a><a href="booking.html">الحجز</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 600 520" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#F6D9B8"/><stop offset="55%" stop-color="#E9BE96"/><stop offset="100%" stop-color="#C99A76"/>
+          </linearGradient>
+          <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#B9866A"/><stop offset="100%" stop-color="#6E4A3C"/>
+          </linearGradient>
+        </defs>
+        <rect width="600" height="520" fill="url(#sky)"/>
+        <circle cx="150" cy="150" r="52" fill="#F7E7CE" opacity=".85"/>
+        <path d="M0 330h600v190H0z" fill="url(#water)"/>
+        <!-- dunes -->
+        <path d="M0 330q90-46 190-20t210-6 200 18v22H0z" fill="#C79A78" opacity=".75"/>
+        <!-- hotel facade with arches -->
+        <rect x="330" y="200" width="250" height="130" fill="#8C5A3E"/>
+        <path d="M330 200h250v18H330z" fill="#A46C4A"/>
+        <g fill="#F3E2CC">
+          <path d="M350 330v-64a20 20 0 0 1 40 0v64z"/>
+          <path d="M410 330v-64a20 20 0 0 1 40 0v64z"/>
+          <path d="M470 330v-64a20 20 0 0 1 40 0v64z"/>
+          <path d="M530 330v-64a20 20 0 0 1 40 0v64z"/>
+        </g>
+        <rect x="330" y="236" width="250" height="8" fill="#C79A78" opacity=".6"/>
+        <!-- palms -->
+        <g stroke="#4B3A2C" stroke-width="6" fill="none" stroke-linecap="round">
+          <path d="M120 336c4-60 2-96-6-130"/>
+          <path d="M120 336c-4-58-2-92 6-126"/>
+        </g>
+        <g fill="#3F5A43">
+          <path d="M114 206c-26-10-44-6-58 6 22 4 38 2 58-6z"/>
+          <path d="M126 206c26-10 44-6 58 6-22 4-38 2-58-6z"/>
+          <path d="M120 200c-8-22-4-38 8-50 4 20 2 34-8 50z"/>
+          <path d="M118 202c-20-4-32-14-38-30 18 4 30 12 38 30z"/>
+          <path d="M122 202c20-4 32-14 38-30-18 4-30 12-38 30z"/>
+        </g>
+        <!-- felucca -->
+        <path d="M210 372h96l-14 22h-68z" fill="#4B3A2C"/>
+        <path d="M262 372V286l52 86z" fill="#F7EAD7"/>
+        <path d="M256 372V286l-46 86z" fill="#EBD6BC"/>
+        <path d="M0 400q60 8 120 0t120 0 120 0 120 0 120 0" stroke="#8A5C46" stroke-width="2" fill="none" opacity=".35"/>
+        <path d="M0 432q60 8 120 0t120 0 120 0 120 0 120 0" stroke="#8A5C46" stroke-width="2" fill="none" opacity=".22"/>
+      </svg>
+    </div>
+    <div class="hero-copy">
+      <div class="container">
+        <span class="label">أسوان · كورنيش النيل</span>
+        <h1>بيت على النهر،<br>فيه ١٢ غرفة بس.</h1>
+        <p class="lead">نُزُل بوتيك في بيت أسواني قديم اترمّم بإيد حرفيين محليين. فطار على السطح، فلوكة خاصة، وسكون مش هتلاقيه في فندق كبير.</p>
+        <div class="hero-cta">
+          <a class="btn btn-terra" href="booking.html">احجز إقامتك</a>
+          <a class="btn btn-line" href="rooms.html">شوف الغرف</a>
+        </div>
+        <div class="hero-facts">
+          <span><b>٤٫٩</b> ★ على ٣١٢ تقييم</span>
+          <span><b>١٢</b> غرفة</span>
+          <span>فطار أسواني مشمول</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <form class="book" aria-label="تحقق من التوفر">
+      <div class="f"><label for="ci">الوصول</label><input id="ci" type="date"></div>
+      <div class="f"><label for="co">المغادرة</label><input id="co" type="date"></div>
+      <div class="f"><label for="gu">الضيوف</label>
+        <select id="gu"><option>شخصين</option><option>شخص واحد</option><option>٣ أفراد</option><option>٤ أفراد</option></select>
+      </div>
+      <a class="btn btn-terra" href="booking.html">تحقّق من التوفر</a>
+    </form>
+  </div>
+
+  <section class="section" id="story">
+    <div class="container split">
+      <div>
+        <span class="label">عن النُزُل</span>
+        <h2 style="margin-top:12px">بيت من ١٩٢٠، اترمّم على مهل</h2>
+        <p class="lead" style="margin-top:14px">البيت كان لأسرة نوبية، وفضل مهجور سنين. اشتريناه سنة ٢٠١٩ ورمّمناه بالطوب اللبن والطين والقش على نفس الطريقة الأصلية — والسرير في كل غرفة اتعمل في ورشة في القرية.</p>
+        <ul class="list-num">
+          <li><b>١</b><div><h3>١٢ غرفة فقط</h3><p>مفيش لوبي كبير ولا موسيقى في الردهة. الضيوف بيتعرفوا على بعض على السطح وقت الغروب.</p></div></li>
+          <li><b>٢</b><div><h3>حرفيين من القرية</h3><p>النجارة والخزف والمفروشات اتعملت محليًا، و٨٠٪ من فريق النُزُل من أسوان.</p></div></li>
+          <li><b>٣</b><div><h3>مياه وطاقة</h3><p>سخانات شمسية على السطح، ومياه مفلترة في كل دور — مفيش بلاستيك في الغرف.</p></div></li>
+        </ul>
+      </div>
+      <figure class="figure" aria-label="رسم توضيحي لفناء النُزُل">
+        <svg viewBox="0 0 480 380" role="img">
+          <rect width="480" height="380" fill="#E8DECD"/>
+          <rect x="40" y="120" width="400" height="220" fill="#F3E9DA"/>
+          <path d="M40 120h400v16H40z" fill="#C79A78"/>
+          <g fill="#B08A4A" opacity=".9">
+            <path d="M80 340V210a30 30 0 0 1 60 0v130z"/>
+            <path d="M170 340V210a30 30 0 0 1 60 0v130z"/>
+            <path d="M260 340V210a30 30 0 0 1 60 0v130z"/>
+            <path d="M350 340V210a30 30 0 0 1 60 0v130z"/>
+          </g>
+          <rect x="0" y="340" width="480" height="40" fill="#C9A883"/>
+          <circle cx="240" cy="70" r="26" fill="#E9BE96"/>
+          <path d="M120 60q60-30 120 0" stroke="#8B7F73" stroke-width="2" fill="none"/>
+        </svg>
+        <figcaption class="small muted" style="padding:10px 12px">الفناء الداخلي — الأروقة الأربعة حول شجرة ليمون عمرها ٤٠ سنة.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--paper" id="rooms">
+    <div class="container">
+      <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between;margin-bottom:24px">
+        <div><span class="label">الغرف</span><h2 style="margin-top:10px">٣ أنواع، كلها بإطلالة</h2></div>
+        <a class="btn btn-line btn-sm" href="rooms.html">كل التفاصيل</a>
+      </div>
+      <div class="grid grid-3">
+        <article class="room reveal">
+          <div class="room-art"><svg viewBox="0 0 320 170" preserveAspectRatio="none" aria-hidden="true"><rect width="320" height="170" fill="#EFE1CD"/><rect x="40" y="40" width="110" height="90" fill="#C79A78"/><path d="M40 40h110v10H40z" fill="#A46C4A"/><path d="M60 130V86a16 16 0 0 1 32 0v44z" fill="#F3E2CC"/><rect x="190" y="70" width="90" height="60" fill="#8C5A3E"/><rect x="0" y="130" width="320" height="40" fill="#B9866A"/></svg></div>
+          <div class="room-body">
+            <h3>غرفة نيلية</h3>
+            <div class="room-meta"><span>٢٢ م²</span><span>سرير كينج</span><span>شرفة على النيل</span></div>
+            <p class="small muted">أربع غرف في الدور التاني، كل واحدة بشرفة صغيرة تطل على النهر مباشرة.</p>
+            <div class="room-foot"><span class="room-price">٣٬٢٠٠ <small>ج.م / ليلة</small></span><a class="btn btn-line btn-sm" href="booking.html">احجز</a></div>
+          </div>
+        </article>
+        <article class="room reveal">
+          <div class="room-art"><svg viewBox="0 0 320 170" preserveAspectRatio="none" aria-hidden="true"><rect width="320" height="170" fill="#EDE3D2"/><rect x="30" y="50" width="90" height="80" fill="#B08A4A"/><rect x="150" y="30" width="140" height="100" fill="#C79A78"/><path d="M150 30h140v10H150z" fill="#8C5A3E"/><circle cx="220" cy="90" r="18" fill="#F3E2CC"/><rect x="0" y="130" width="320" height="40" fill="#C9A883"/></svg></div>
+          <div class="room-body">
+            <h3>غرفة الحديقة</h3>
+            <div class="room-meta"><span>٢٦ م²</span><span>سرير كبير</span><span>تراس على الفناء</span></div>
+            <p class="small muted">ست غرف في الدور الأرضي بتراسات تفتح على الفناء وشجرة الليمون.</p>
+            <div class="room-foot"><span class="room-price">٢٬٨٠٠ <small>ج.م / ليلة</small></span><a class="btn btn-line btn-sm" href="booking.html">احجز</a></div>
+          </div>
+        </article>
+        <article class="room reveal">
+          <div class="room-art"><svg viewBox="0 0 320 170" preserveAspectRatio="none" aria-hidden="true"><rect width="320" height="170" fill="#E8DECD"/><rect x="20" y="20" width="280" height="110" fill="#8C5A3E"/><path d="M20 20h280v12H20z" fill="#A46C4A"/><g fill="#F3E2CC"><path d="M60 130V84a16 16 0 0 1 32 0v46z"/><path d="M140 130V84a16 16 0 0 1 32 0v46z"/><path d="M220 130V84a16 16 0 0 1 32 0v46z"/></g><rect x="0" y="130" width="320" height="40" fill="#B9866A"/></svg></div>
+          <div class="room-body">
+            <h3>سويت السطح</h3>
+            <div class="room-meta"><span>٤٠ م²</span><span>غرفة + صالة</span><span>سطح خاص</span></div>
+            <p class="small muted">غرفتان فقط في الدور الأخير، بسطح خاص وإطلالة ٣٦٠° على النيل والمدينة.</p>
+            <div class="room-foot"><span class="room-price">٤٬٦٠٠ <small>ج.م / ليلة</small></span><a class="btn btn-line btn-sm" href="booking.html">احجز</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="dining">
+    <div class="container split">
+      <figure class="figure" aria-label="رسم توضيحي لطبق أسواني">
+        <svg viewBox="0 0 480 360" role="img">
+          <rect width="480" height="360" fill="#EFE1CD"/>
+          <circle cx="240" cy="180" r="120" fill="#F3E9DA"/>
+          <circle cx="240" cy="180" r="88" fill="#C2652F" opacity=".18"/>
+          <circle cx="240" cy="180" r="58" fill="#3F5A43" opacity=".2"/>
+          <path d="M120 300h240" stroke="#B08A4A" stroke-width="3"/>
+          <g fill="#8C5A3E"><circle cx="150" cy="120" r="10"/><circle cx="330" cy="120" r="10"/></g>
+          <path d="M60 60q30 30 0 60" stroke="#B08A4A" stroke-width="2" fill="none"/>
+        </svg>
+      </figure>
+      <div>
+        <span class="label">المطعم</span>
+        <h2 style="margin-top:12px">مطبخ أسواني، على مهل</h2>
+        <p class="lead" style="margin-top:14px">الفطار مشمول في كل إقامة: فول بالزيت الحار، جبنة مش، عيش بلدي من الفرن، وعسل تمر. والعشا في مطعم السطح بخمسة أطباق بتحكي مطبخ النوبة — بيتغيّر كل يوم.</p>
+        <ul class="list-num">
+          <li><b>٧</b><div><h3>الفطار من ٧ لـ ١٠ ص</h3><p>على السطح، أو في الغرفة لو صحيت متأخر.</p></div></li>
+          <li><b>٨</b><div><h3>العشا من ٨ لـ ١٠ م</h3><p>قايمة ثابتة كل يوم — حاجة واحدة بس، بتتعمل صح.</p></div></li>
+          <li><b>·</b><div><h3>طلبات خاصة</h3><p>نباتي أو بدون جلوتين — قولنا قبل الوصول بيومين.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--ink">
+    <div class="container">
+      <div class="grid grid-2" style="gap:26px;align-items:center">
+        <div>
+          <span class="label" style="color:#C2652F">تقييمات</span>
+          <h2 style="color:#fff;margin-top:12px">اللي قالوه بعد ما سافروا</h2>
+        </div>
+        <div class="quote" style="background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.12)">
+          <p style="color:#F2EAE0">«أحلى حاجة كانت الفطار على السطح والفلوكة قبل الغروب. البيت حاسس إنه بيت فعلًا، مش فندق.»</p>
+          <footer style="color:#B9AC9C">ليلى م. — القاهرة · نوفمبر ٢٠٢٦</footer>
+        </div>
+      </div>
+      <div class="grid grid-2" style="margin-top:20px">
+        <div class="quote" style="background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.12)"><p style="color:#F2EAE0">«الغرفة النيلية تستاهل الفرق. صحيت على صوت النهر كل يوم.»</p><footer style="color:#B9AC9C">أحمد ع. — الإسكندرية · أكتوبر ٢٠٢٦</footer></div>
+        <div class="quote" style="background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.12)"><p style="color:#F2EAE0">«الفريق رتّب لنا رحلة أبو سمبل في نفس اليوم، والمرشد كان ممتاز.»</p><footer style="color:#B9AC9C">مونيكا وبيتر — برلين · نوفمبر ٢٠٢٦</footer></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="band">
+        <span class="label" style="color:#C2652F">الحجز المباشر</span>
+        <h2>احجز من هنا، والسعر أقل ٨٪</h2>
+        <p>الحجز المباشر بيوفر عمولة منصات الحجز، وبنرجّعها لك في شكل خصم. الإلغاء مجاني قبل ٧ أيام.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-terra" href="booking.html">تحقّق من التوفر</a>
+          <a class="btn btn-line-light" href="experience.html">شوف التجارب</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html" style="color:#F2EAE0"><b style="color:#F2EAE0">نُزُل</b><small style="color:#8E8274">Nuzul · Aswan</small></a>
+        <p style="margin-top:12px;max-width:34ch">كورنيش النيل، أسوان — ١٢ غرفة، مطعم سطح، ورحلات فلوكة خاصة.</p>
+      </div>
+      <div><h4>الإقامة</h4><a href="rooms.html">الغرف والأسعار</a><a href="experience.html">التجارب</a><a href="booking.html">الحجز</a></div>
+      <div><h4>المكان</h4><a href="index.html#story">عن النُزُل</a><a href="index.html#dining">المطعم</a><a href="experience.html#getting">الوصول</a></div>
+      <div><h4>تواصل</h4><a href="tel:+20971234567" dir="ltr">+20 97 123 4567</a><a href="mailto:stay@nuzul-aswan.com">stay@nuzul-aswan.com</a><p>الاستقبال ٢٤ ساعة</p></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 نُزُل النيل — ديمو عرض من Nexora. الأسعار توضيحية.</span><span>أسوان، مصر</span></div>
+  </div>
+</footer>
+<script>
+(function(){var b=document.getElementById('menuBtn'),m=document.getElementById('mobileMenu');
+if(b&&m){b.addEventListener('click',function(){var o=m.classList.toggle('is-open');b.setAttribute('aria-expanded',o);});}
+var els=document.querySelectorAll('.reveal');
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('is-in')});return;}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('is-in');io.unobserve(x.target);}});},{threshold:.1});
+els.forEach(function(e){io.observe(e)});})();
+</script>
 </body>
 </html>

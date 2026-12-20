@@ -1,28 +1,243 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rehlaty Travel - demo</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter',sans-serif;background:#0a0a0a;color:#e0e0e0;min-height:100vh;display:flex;align-items:center;justify-content:center}
-.hero{text-align:center;padding:60px 40px;max-width:650px}
-.badge{display:inline-block;padding:6px 18px;border-radius:20px;font-size:0.8em;font-weight:600;background:#38bdf822;color:#38bdf8;border:1px solid #38bdf844;margin-bottom:28px}
-h1{font-size:2.4em;font-weight:700;color:#fff;margin-bottom:16px}
-p{color:#9a9a9a;font-size:1.1em;line-height:1.7;margin-bottom:40px}
-.status{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border-radius:12px;background:#1a1a1a;border:1px solid #2e2e2e;font-size:0.9em;color:#6b6b6b}
-.dot{width:8px;height:8px;border-radius:50%;background:#fbbf24;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رحلتي — وكالة سفر | رحلات مصر والبحر وإسطنبول بأسعار واضحة</title>
+<meta name="description" content="رحلتي وكالة سفر مصرية: رحلات شرم الشيخ والغردقة وأسوان والأقصر ودهب، وبرامج إسطنبول وجورجيا. أسعار بالجنيه المصري وبرامج واضحة.">
+<meta name="theme-color" content="#0EA5E9">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230EA5E9'/><path d='M6 22l6-9 4 5 3-4 7 8z' fill='white'/><circle cx='23' cy='9' r='3' fill='%23FDBA74'/></svg>">
 </head>
 <body>
-<div class="hero">
-<div class="badge">سياحة</div>
-<h1>Rehlaty Travel</h1>
-<p>رحلتى سفر وحجوزات</p>
-<div class="status"><span class="dot"></span> Coming Soon</div>
-</div>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 20l5-8 3.5 4.5L15 11l6 9z"/><circle cx="17.5" cy="6.5" r="2.2"/></svg></span>
+      <span>رحلتي<small>Rehlaty Travel</small></span>
+    </a>
+    <nav class="nav-links" aria-label="التنقل الرئيسي">
+      <a href="destinations.html">الوجهات</a>
+      <a href="packages.html">البرامج</a>
+      <a href="index.html#why">ليه رحلتي</a>
+      <a href="index.html#reviews">تقييمات</a>
+      <a href="contact.html">احجز</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost btn-sm ghost" href="tel:+201112345678" dir="ltr">0111 234 5678</a>
+      <a class="btn btn-sun btn-sm" href="contact.html">احجز رحلتك</a>
+      <button class="menu-toggle" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="القائمة">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="destinations.html">الوجهات</a><a href="packages.html">البرامج</a><a href="index.html#why">ليه رحلتي</a><a href="index.html#reviews">تقييمات</a><a href="contact.html">احجز</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow"><b>عرض الشتاء</b> · أسوان ٣ ليالي بخصم ١٥٪</span>
+        <h1>رحلتك جاهزة، <span>من الباب للباب</span>.</h1>
+        <p class="lead">فنادق مختارة، انتقالات مطار، ومرشد بيتكلم عربي — بسعر واحد مكتوب قبل الحجز. بنشتغل في مصر وإسطنبول وجورجيا من ٢٠١٧.</p>
+        <div class="hero-proof">
+          <span><b>٩٬٤٠٠</b> مسافر معانا</span>
+          <span><b>٤٫٨</b> ★ تقييم جوجل</span>
+          <span>دفع بالتقسيط على ٣ شهور</span>
+        </div>
+      </div>
+
+      <form class="search" aria-label="ابحث عن رحلة">
+        <div class="row">
+          <div><label for="to">الوجهة</label>
+            <select id="to"><option>شرم الشيخ</option><option>الغردقة</option><option>أسوان</option><option>الأقصر</option><option>دهب</option><option>مرسى علم</option><option>إسطنبول</option><option>تبليسي — جورجيا</option></select>
+          </div>
+          <div><label for="from">تاريخ السفر</label><input id="from" type="date"></div>
+          <div><label for="who">عدد المسافرين</label>
+            <select id="who"><option>شخص واحد</option><option>شخصين</option><option>٣ – ٤ أفراد</option><option>٥ – ٨ أفراد</option></select>
+          </div>
+          <div><a class="btn btn-sun btn-block" href="packages.html">شوف البرامج</a></div>
+        </div>
+        <p class="small muted">الأسعار للفرد في الغرفة المزدوجة، شاملة الإقامة والانتقالات.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:10px">
+    <div class="container">
+      <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between;margin-bottom:22px">
+        <div>
+          <span class="eyebrow">الأكثر طلبًا</span>
+          <h2 style="margin-top:12px">٦ وجهات بنحجزها كل أسبوع</h2>
+        </div>
+        <a class="btn btn-ghost btn-sm" href="destinations.html">كل الوجهات</a>
+      </div>
+      <div class="grid grid-3">
+        <article class="dest reveal">
+          <div class="dest-art"><svg viewBox="0 0 320 150" preserveAspectRatio="none" aria-hidden="true">
+            <defs><linearGradient id="s1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7DD3FC"/><stop offset="1" stop-color="#38BDF8"/></linearGradient></defs>
+            <rect width="320" height="150" fill="url(#s1)"/><circle cx="255" cy="38" r="18" fill="#FDE68A"/>
+            <path d="M0 108h320v42H0z" fill="#0EA5E9"/><path d="M0 108q80-14 160 0t160 0v42H0z" fill="#0284C7" opacity=".55"/>
+            <path d="M40 108l22-26 22 26z" fill="#FEF3C7"/><rect x="58" y="108" width="8" height="10" fill="#92400E"/></svg></div>
+          <div class="dest-body">
+            <h3>شرم الشيخ</h3>
+            <div class="dest-meta"><span>٤ ليالي</span><span>طيران + فندق</span><span>ألوانش فيفا</span></div>
+            <p class="small muted">شعاب نعمة، رحلة سفاري بالصحراء، وعشاء بدوي.</p>
+            <div class="dest-foot"><span class="price">٨٬٤٠٠ <small>ج.م / فرد</small></span><span class="rating">★ ٤٫٨</span></div>
+          </div>
+        </article>
+
+        <article class="dest reveal">
+          <div class="dest-art"><svg viewBox="0 0 320 150" preserveAspectRatio="none" aria-hidden="true">
+            <rect width="320" height="150" fill="#FEF3C7"/><circle cx="70" cy="40" r="20" fill="#FB923C"/>
+            <path d="M0 120l70-40 60 30 50-46 60 40 80-30v66H0z" fill="#F59E0B" opacity=".35"/>
+            <path d="M120 150l40-70 40 70z" fill="#D97706"/><path d="M160 80l14 70h-28z" fill="#B45309" opacity=".5"/>
+            <path d="M0 150h320v-18c-50-10-90 6-140 0S40 118 0 128z" fill="#FCD34D"/></svg></div>
+          <div class="dest-body">
+            <h3>الأقصر وأسوان</h3>
+            <div class="dest-meta"><span>٥ ليالي</span><span>نهر النيل</span><span>مرشد آثار</span></div>
+            <p class="small muted">معبد الكرنك، وادي الملوك، ورحلة فلوكة وقت الغروب.</p>
+            <div class="dest-foot"><span class="price">٧٬٦٠٠ <small>ج.م / فرد</small></span><span class="rating">★ ٤٫٩</span></div>
+          </div>
+        </article>
+
+        <article class="dest reveal">
+          <div class="dest-art"><svg viewBox="0 0 320 150" preserveAspectRatio="none" aria-hidden="true">
+            <rect width="320" height="150" fill="#BAE6FD"/><path d="M0 100l60-40 50 26 60-50 70 46 80-30v98H0z" fill="#0C4A6E" opacity=".85"/>
+            <path d="M0 120q60-16 120 0t120 0 80 0v30H0z" fill="#0284C7"/>
+            <circle cx="250" cy="34" r="14" fill="#FEF9C3"/></svg></div>
+          <div class="dest-body">
+            <h3>دهب</h3>
+            <div class="dest-meta"><span>٣ ليالي</span><span>كامب على البحر</span><span>غوص</span></div>
+            <p class="small muted">البلو هول، ورحلة غوص للمبتدئين مع مدرب معتمد.</p>
+            <div class="dest-foot"><span class="price">٤٬٩٠٠ <small>ج.م / فرد</small></span><span class="rating">★ ٤٫٧</span></div>
+          </div>
+        </article>
+
+        <article class="dest reveal">
+          <div class="dest-art"><svg viewBox="0 0 320 150" preserveAspectRatio="none" aria-hidden="true">
+            <rect width="320" height="150" fill="#99F6E4"/><path d="M0 96q40-24 80 0t80 0 80 0 80 0v54H0z" fill="#0D9488" opacity=".5"/>
+            <path d="M0 118q50-18 100 0t100 0 120 0v32H0z" fill="#0F766E"/>
+            <circle cx="60" cy="36" r="16" fill="#FEF3C7"/><path d="M200 96l18-22 18 22z" fill="#134E4A"/></svg></div>
+          <div class="dest-body">
+            <h3>الغردقة</h3>
+            <div class="dest-meta"><span>٤ ليالي</span><span>All inclusive</span><span>جزيرة الجفتون</span></div>
+            <p class="small muted">منتجع على البحر مباشرة، ورحلة يوم كامل بالمركب.</p>
+            <div class="dest-foot"><span class="price">٧٬٢٠٠ <small>ج.م / فرد</small></span><span class="rating">★ ٤٫٦</span></div>
+          </div>
+        </article>
+
+        <article class="dest reveal">
+          <div class="dest-art"><svg viewBox="0 0 320 150" preserveAspectRatio="none" aria-hidden="true">
+            <rect width="320" height="150" fill="#E0F2FE"/><path d="M40 150V60h40v90zM120 150V40h46v110zM190 150V70h38v80zM250 150V52h34v98z" fill="#1E3A8A" opacity=".8"/>
+            <circle cx="160" cy="26" r="12" fill="#FCA5A5"/><path d="M0 150h320v-16H0z" fill="#0C4A6E" opacity=".3"/></svg></div>
+          <div class="dest-body">
+            <h3>إسطنبول</h3>
+            <div class="dest-meta"><span>٥ ليالي</span><span>طيران مباشر</span><span>جولات يومية</span></div>
+            <p class="small muted">آيا صوفيا، البسفور، وبازار المسجد الكبير مع مرشد عربي.</p>
+            <div class="dest-foot"><span class="price">١٤٬٥٠٠ <small>ج.م / فرد</small></span><span class="rating">★ ٤٫٨</span></div>
+          </div>
+        </article>
+
+        <article class="dest reveal">
+          <div class="dest-art"><svg viewBox="0 0 320 150" preserveAspectRatio="none" aria-hidden="true">
+            <rect width="320" height="150" fill="#DBEAFE"/><path d="M0 110l70-56 50 34 55-52 65 54 80-34v94H0z" fill="#166534" opacity=".7"/>
+            <path d="M0 128q60-14 120 0t120 0 80 0v22H0z" fill="#14532D"/><circle cx="270" cy="30" r="12" fill="#FEF08A"/></svg></div>
+          <div class="dest-body">
+            <h3>تبليسي — جورجيا</h3>
+            <div class="dest-meta"><span>٦ ليالي</span><span>تبليسي + باتومي</span><span>تأشيرة مجانية</span></div>
+            <p class="small muted">جبال كازبيجي، بحيرة سيفان، ومدينة باتومي على البحر.</p>
+            <div class="dest-foot"><span class="price">١٩٬٨٠٠ <small>ج.م / فرد</small></span><span class="rating">★ ٤٫٩</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="why" style="background:#fff;border-block:1px solid var(--line-2)">
+    <div class="container">
+      <div style="max-width:600px;margin-bottom:26px">
+        <span class="eyebrow">ليه رحلتي</span>
+        <h2 style="margin-top:12px">بنشتغل بالتفاصيل اللي بتفرق فعلًا</h2>
+      </div>
+      <div class="grid grid-4">
+        <div class="why reveal"><div class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>سعر مكتوب من الأول</h3><p>مفيش مصاريف بتظهر في المطار. البرنامج مكتوب باللي داخل واللي مش داخل.</p></div>
+        <div class="why reveal"><div class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>رد في ١٥ دقيقة</h3><p>فريق على واتساب من ٩ ص لـ ١٠ م، وبيرد على أي استفسار أثناء الرحلة كمان.</p></div>
+        <div class="why reveal"><div class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19V5M4 19h16"/><path d="M8 15l4-6 4 3 4-7"/></svg></div><h3>فنادق اتشافت</h3><p>بنروح الفنادق قبل ما نحطها في برنامج. لو الفندق مش زي الصور، بنشيله.</p></div>
+        <div class="why reveal"><div class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 10h18M6 10V6h12v4M5 10v9h14v-9"/></svg></div><h3>تقسيط بدون فوايد</h3><p>٣ دفعات على ٣ شهور، والأولى ٣٠٪ وقت تأكيد الحجز.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reviews">
+    <div class="container">
+      <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between;margin-bottom:22px">
+        <div><span class="eyebrow">تقييمات</span><h2 style="margin-top:12px">من مسافرين سافروا معانا فعلًا</h2></div>
+        <span class="small muted">٤٫٨ من ٥ · ١٬٢٣٠ تقييم</span>
+      </div>
+      <div class="grid grid-3">
+        <article class="review reveal"><p>«حجزنا أسوان في ٣ أيام قبل السفر، وكل حاجة كانت جاهزة: الاستقبال في المطار، الفندق، والفلوكة. حتى لما الطيارة اتأخرت، المندوب كان مستني.»</p><footer><span class="who">ن</span><div><b>نهى وأحمد</b>أسوان · نوفمبر ٢٠٢٦</div></footer></article>
+        <article class="review reveal"><p>«أول مرة أسافر مع شركة، وكنت خايف من المصاريف المخفية. دفعت اللي مكتوب بالظبط، والتأشيرة كانت جاهزة قبل السفر بأسبوع.»</p><footer><span class="who">م</span><div><b>محمود سيد</b>إسطنبول · أكتوبر ٢٠٢٦</div></footer></article>
+        <article class="review reveal"><p>«البرنامج مناسب جدًا لعيلة فيها أطفال — الأيام مش مضغوطة، وفيه وقت راحة، والمرشد كان بيكلم الأطفال ببساطة.»</p><footer><span class="who">س</span><div><b>سارة عبد الله</b>الغردقة · أغسطس ٢٠٢٦</div></footer></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="band">
+        <span class="eyebrow" style="background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.3);color:#fff">عرض الشتاء</span>
+        <h2 style="color:#fff">أسوان ٣ ليالي — ٥٬٩٠٠ ج.م للفرد</h2>
+        <p>فندق ٤ نجوم على النيل، فطار وعشاء، زيارة أبو سمبل، وانتقالات المطار. العرض لحد ١٥ يناير.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-sun" href="contact.html">احجز أسوان</a>
+          <a class="btn btn-ghost" href="packages.html">شوف باقي البرامج</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container" style="max-width:820px">
+      <h2 class="center" style="margin-bottom:20px">أسئلة قبل الحجز</h2>
+      <div style="display:grid;gap:10px">
+        <details open><summary>الأسعار شاملة إيه بالظبط؟</summary><p>الإقامة، الفطار، الانتقالات من وإلى المطار، والبرامج اليومية المكتوبة في صفحة البرنامج. تذاكر الطيران الداخلي مكتوبة بشكل منفصل لو مش داخلة. أي مصاريف شخصية أو أنشطة اختيارية مش داخلة.</p></details>
+        <details><summary>ينفع أدفع تقسيط؟</summary><p>أيوه: ٣٠٪ وقت الحجز، والباقي على دفعتين قبل السفر بأسبوعين. مفيش فوايد على التقسيط.</p></details>
+        <details><summary>لو حصل ظرف وسافرت؟</summary><p>شروط الإلغاء مكتوبة في تأكيد الحجز: إلغاء قبل ١٤ يوم بيرجع ٧٠٪، وقبل ٧ أيام بيرجع ٥٠٪. بنساعد في تحويل الحجز لاسم تاني بدون رسوم لو قبل ٥ أيام.</p></details>
+        <details><summary>بتوفروا تأشيرة إسطنبول وجورجيا؟</summary><p>جورجيا بدون تأشيرة للمصريين بشروط معينة، وإسطنبول بنجهّز الأوراق وبنحجز المواعيد. الرسوم الرسمية بتتكتب في عرض السعر.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html" style="color:#fff"><span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 20l5-8 3.5 4.5L15 11l6 9z"/><circle cx="17.5" cy="6.5" r="2.2"/></svg></span><span style="color:#fff">رحلتي<small style="color:#9CC9DF">Rehlaty Travel</small></span></a>
+        <p style="margin-top:12px;max-width:34ch">وكالة سفر مصرية — رحلات داخل مصر وإلى إسطنبول وجورجيا. رخصة سياحة ٢٠١٧.</p>
+      </div>
+      <div><h4>الوجهات</h4><a href="destinations.html">شرم الشيخ</a><a href="destinations.html">الغردقة</a><a href="destinations.html">أسوان والأقصر</a><a href="destinations.html">إسطنبول</a></div>
+      <div><h4>الحجز</h4><a href="packages.html">البرامج والأسعار</a><a href="contact.html">احجز الآن</a><a href="index.html#reviews">تقييمات</a></div>
+      <div><h4>تواصل</h4><a href="tel:+201112345678" dir="ltr">0111 234 5678</a><a href="mailto:book@rehlaty.eg">book@rehlaty.eg</a><p>٥ ش. البطل أحمد عبد العزيز، المهندسين، الجيزة</p></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 رحلتي — ديمو عرض من Nexora. الأسعار توضيحية.</span><span>القاهرة</span></div>
+  </div>
+</footer>
+<script>
+(function(){var b=document.getElementById('menuBtn'),m=document.getElementById('mobileMenu');
+if(b&&m){b.addEventListener('click',function(){var o=m.classList.toggle('is-open');b.setAttribute('aria-expanded',o);});}
+var els=document.querySelectorAll('.reveal');
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('is-in')});return;}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('is-in');io.unobserve(x.target);}});},{threshold:.1});
+els.forEach(function(e){io.observe(e)});})();
+</script>
 </body>
 </html>

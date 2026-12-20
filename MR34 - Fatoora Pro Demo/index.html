@@ -1,28 +1,235 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fatoora Pro - demo</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter',sans-serif;background:#0a0a0a;color:#e0e0e0;min-height:100vh;display:flex;align-items:center;justify-content:center}
-.hero{text-align:center;padding:60px 40px;max-width:650px}
-.badge{display:inline-block;padding:6px 18px;border-radius:20px;font-size:0.8em;font-weight:600;background:#6b728022;color:#6b7280;border:1px solid #6b728044;margin-bottom:28px}
-h1{font-size:2.4em;font-weight:700;color:#fff;margin-bottom:16px}
-p{color:#9a9a9a;font-size:1.1em;line-height:1.7;margin-bottom:40px}
-.status{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;border-radius:12px;background:#1a1a1a;border:1px solid #2e2e2e;font-size:0.9em;color:#6b6b6b}
-.dot{width:8px;height:8px;border-radius:50%;background:#fbbf24;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فاتورة برو — فواتير ومحاسبة للمشاريع الصغيرة | متوافق مع الفاتورة الإلكترونية</title>
+<meta name="description" content="فاتورة برو: إصدار فواتير إلكترونية متوافقة مع مصلحة الضرائب، متابعة تحصيل ومصروفات، وتقارير شهرية جاهزة. بالجنيه المصري.">
+<meta name="theme-color" content="#060B18">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2322C55E'/><path d='M11 9h10M11 14h10M11 19h6' stroke='%2306140A' stroke-width='2.4' stroke-linecap='round'/></svg>">
 </head>
 <body>
-<div class="hero">
-<div class="badge">فواتير</div>
-<h1>Fatoora Pro</h1>
-<p>نظام فواتير احترافي</p>
-<div class="status"><span class="dot"></span> Coming Soon</div>
-</div>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">ف</span>
+      <span>فاتورة برو<small>Fatoora Pro</small></span>
+    </a>
+    <nav class="nav-links" aria-label="التنقل الرئيسي">
+      <a href="features.html">المميزات</a>
+      <a href="#how">طريقة العمل</a>
+      <a href="#pricing">الأسعار</a>
+      <a href="dashboard.html">الديمو</a>
+      <a href="contact.html">تواصل</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost btn-sm ghost" href="dashboard.html">شوف الديمو</a>
+      <a class="btn btn-primary btn-sm" href="contact.html">جرّب مجانًا</a>
+      <button class="menu-toggle" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="القائمة">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="features.html">المميزات</a><a href="#how">طريقة العمل</a><a href="#pricing">الأسعار</a><a href="dashboard.html">الديمو</a><a href="contact.html">تواصل</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="kicker"><i></i> متوافق مع منظومة الفاتورة الإلكترونية</span>
+        <h1>فواتيرك بتطلع صح، <span>وتحصيلك</span> بيبان.</h1>
+        <p class="lead">فاتورة برو بيعمل الفاتورة، يحسب ضريبة القيمة المضافة ١٤٪، يبعت الفاتورة للعميل، ويفضل فاكر مين دفع ومين لأ — من غير محاسب بدوام كامل.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="contact.html">ابدأ ٣٠ يوم مجانًا</a>
+          <a class="btn btn-ghost" href="dashboard.html">شوف لوحة التحكم</a>
+        </div>
+        <div class="hero-meta">
+          <span><b>١٬٢٤٠</b> نشاط بيستخدمه</span>
+          <span><b>٤٨ ألف</b> فاتورة الشهر اللي فات</span>
+          <span>· بدون بطاقة بنكية</span>
+        </div>
+      </div>
+
+      <div class="window" aria-label="نموذج فاتورة داخل النظام">
+        <div class="window-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>فاتورة INV-2026-0418</span></div>
+        <div class="window-body">
+          <div class="mini-kpis">
+            <div class="mini-kpi"><small>فواتير الشهر</small><b>٤٨</b><span class="up">+٩ عن نوفمبر</span></div>
+            <div class="mini-kpi"><small>محصّل</small><b>١٨٤٬٣٠٠</b><span class="up">٧٦٪ من الإجمالي</span></div>
+            <div class="mini-kpi"><small>متأخر</small><b>٢٩٬٤٠٠</b><span class="small muted">٥ فواتير</span></div>
+            <div class="mini-kpi"><small>ض.ق.م</small><b>٢٢٬٦٠٨</b><span class="small muted">جاهزة للإقرار</span></div>
+          </div>
+          <div class="invoice">
+            <div class="invoice-head"><b>شركة النور للتوريدات</b><span>#INV-2026-0418</span></div>
+            <div class="invoice-row"><span>تصميم هوية + دليل استخدام</span><span class="num">١٨٬٠٠٠٫٠٠</span></div>
+            <div class="invoice-row"><span>ضريبة قيمة مضافة ١٤٪</span><span class="num">٢٬٥٢٠٫٠٠</span></div>
+            <div class="invoice-row"><span>خصم عميل دائم</span><span class="num">−١٬٠٠٠٫٠٠</span></div>
+            <div class="invoice-total"><span>الإجمالي</span><span class="num">١٩٬٥٢٠٫٠٠ ج.م</span></div>
+            <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
+              <span class="badge badge-ok">أُرسلت للضرائب</span>
+              <span class="badge badge-wait">مستحقة بعد ٧ أيام</span>
+              <span class="badge badge-ok">تذكير واتساب مفعّل</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-block:20px">
+    <div class="container">
+      <div class="logos"><span>مكتب النجار للمحاسبة</span><span>شركة دلتا للتوريدات</span><span>استوديو ريشة</span><span>أكاديمية سكيلز</span><span>معرض لاڤيتا</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div style="max-width:620px;margin-bottom:28px">
+        <span class="kicker"><i></i> المميزات</span>
+        <h2 style="margin-top:14px">الفاتورة، والتحصيل، والضريبة — في مسار واحد</h2>
+        <p class="lead" style="margin-top:10px">مش بس تصميم فاتورة حلو. النظام بيقفل الدورة من عرض السعر لحد ما الفلوس تدخل الحساب.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <div class="ico ico--green" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h6M9 16h4"/></svg></div>
+          <h3>فاتورة إلكترونية معتمدة</h3>
+          <p>ترقيم تلقائي، بيانات المشتري، وحقول الضريبة بالشكل اللي منظومة الضرائب بتطلبه. تصدير XML/PDF وربط مباشر.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 17l5-6 4 3 4-6 5 5"/><path d="M3 21h18"/></svg></div>
+          <h3>تحصيل ومتابعة تأخير</h3>
+          <p>كل فاتورة ليها حالة وتاريخ استحقاق، وتذكير تلقائي على واتساب قبل الميعاد وبعده — بالرسالة اللي تختارها.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 9h8M8 13h5"/></svg></div>
+          <h3>مصروفات ومخزون</h3>
+          <p>سجّل مصروف المشروع وربطه بالفاتورة، وتابع أصنافك وكمياتها. الفرق بين إيراد المشروع وربحه بيبان.</p>
+        </article>
+        <article class="card card--wide reveal">
+          <div style="display:grid;gap:16px">
+            <div>
+              <h3>تقارير جاهزة للإقرار الضريبي</h3>
+              <p style="margin-top:4px">إجمالي المبيعات، ضريبة المخرجات والمدخلات، وصافي المستحق — تقرير شهري وربع سنوي بصيغة يقبلها المحاسب على طول.</p>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>الشهر</th><th>المبيعات</th><th>ض. مخرجات</th><th>ض. مدخلات</th><th>المستحق</th></tr></thead>
+                <tbody>
+                  <tr><td>سبتمبر</td><td class="n">١٤٢٬٥٠٠</td><td class="n">١٩٬٩٥٠</td><td class="n">٧٬٢٠٠</td><td class="n">١٢٬٧٥٠</td></tr>
+                  <tr><td>أكتوبر</td><td class="n">١٦٨٬٠٠٠</td><td class="n">٢٣٬٥٢٠</td><td class="n">٨٬٩٠٠</td><td class="n">١٤٬٦٢٠</td></tr>
+                  <tr><td>نوفمبر</td><td class="n">١٥٥٬٤٠٠</td><td class="n">٢١٬٧٥٦</td><td class="n">٦٬٤٥٠</td><td class="n">١٥٬٣٠٦</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="ico ico--green" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l7 4v6c0 4-3 6.5-7 8-4-1.5-7-4-7-8V7z"/></svg></div>
+          <h3>صلاحيات وسجل</h3>
+          <p>محاسب، مندوب، ومدير — كل واحد بيشوف اللي يخصه. وأي تعديل على فاتورة مسجّل باسم صاحبه.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how" style="background:var(--bg-2);border-block:1px solid var(--line-2)">
+    <div class="container">
+      <div style="max-width:620px;margin-bottom:26px">
+        <span class="kicker"><i></i> طريقة العمل</span>
+        <h2 style="margin-top:14px">من عرض السعر للتحصيل في ٤ خطوات</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><h3>اعمل العرض</h3><p>اختار العميل، أضف البنود، والنظام يحسب الضريبة والخصم لوحده.</p></div>
+        <div class="step reveal"><h3>حوّله فاتورة</h3><p>ضغطة واحدة تحوّل العرض لفاتورة بترقيم رسمي وبيانات ضريبية كاملة.</p></div>
+        <div class="step reveal"><h3>ابعت وتابع</h3><p>الفاتورة تروح للميل والواتساب، والتذكير يشتغل لوحدها قبل الاستحقاق.</p></div>
+        <div class="step reveal" style="grid-column:1/-1"><h3>اقفل الشهر</h3><p>تقرير الضريبة والتحصيل جاهز، وتقدر تصدّره للمحاسب أو تربطه ببرنامج المحاسبة اللي بيشتغل عليه.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="center" style="max-width:620px;margin:0 auto 28px">
+        <span class="kicker"><i></i> الأسعار</span>
+        <h2 style="margin-top:14px">سعر ثابت بالجنيه، بعدد فواتير معروف</h2>
+        <p class="lead" style="margin-top:10px">دفع شهري أو سنوي (خصم شهرين). الإلغاء في أي وقت من الإعدادات.</p>
+      </div>
+      <div class="pricing">
+        <article class="plan reveal">
+          <h3>فريلانسر</h3>
+          <div class="price">٢٤٩ <small>ج.م / شهر</small></div>
+          <ul><li>٥٠ فاتورة في الشهر</li><li>عميل واحد مستخدم</li><li>تذكيرات واتساب</li><li>تقارير أساسية</li></ul>
+          <a class="btn btn-ghost btn-block" href="contact.html">ابدأ مجانًا</a>
+        </article>
+        <article class="plan plan--hot reveal">
+          <span class="hot-tag">الأكثر اختيارًا</span>
+          <h3>شركة صغيرة</h3>
+          <div class="price">٤٩٩ <small>ج.م / شهر</small></div>
+          <ul><li>فواتير غير محدودة</li><li>٣ مستخدمين</li><li>فاتورة إلكترونية + تصدير XML</li><li>مخزون ومصروفات المشاريع</li><li>تقارير الضريبة الشهرية</li></ul>
+          <a class="btn btn-primary btn-block" href="contact.html">ابدأ مجانًا</a>
+        </article>
+        <article class="plan reveal">
+          <h3>مكتب محاسبة</h3>
+          <div class="price">٩٩٩ <small>ج.م / شهر</small></div>
+          <ul><li>حتى ١٠ شركات تحت حساب واحد</li><li>مستخدمين غير محدودين</li><li>صلاحيات تفصيلية</li><li>تصدير محاسبي وAPI</li><li>دعم أولوية</li></ul>
+          <a class="btn btn-ghost btn-block" href="contact.html">اطلب عرض</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-2" style="align-items:start;gap:26px">
+        <div>
+          <h2>أسئلة بتتكرر</h2>
+          <div style="display:grid;gap:10px;margin-top:18px">
+            <details open><summary>النظام معتمد من مصلحة الضرائب؟</summary><p>النظام بيطلع الفاتورة بالحقول والصيغة اللي منظومة الفاتورة الإلكترونية بتطلبها، وبيقدر يصدّرها XML لرفعها. الاعتماد النهائي بيبقى على تسجيل النشاط في المنظومة، وفريقنا بيساعدك في الخطوة دي.</p></details>
+            <details><summary>بيشتغل مع محاسبي الحالي؟</summary><p>أيوه. بتصدّر تقرير شهري Excel أو قيود بصيغة CSV تدخل على أي برنامج محاسبة، وفي الخطة الكبيرة API مباشر.</p></details>
+            <details><summary>لو العميل دفع نقدي؟</summary><p>بتسجّل الدفعة النقدية على الفاتورة، والحالة تتقفل، وتظهر في تقرير التحصيل مع طريقة الدفع.</p></details>
+            <details><summary>البيانات بتتخزن فين؟</summary><p>على سيرفرات داخل مصر، ونسخة احتياطية يومية. كل شركة بياناتها معزولة عن غيرها.</p></details>
+          </div>
+        </div>
+        <div class="cta">
+          <span class="kicker" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#DFF7E6"><i></i> جاهز تجرب؟</span>
+          <h2>٣٠ يوم كاملين على فواتيرك الحقيقية</h2>
+          <p>من غير بطاقة. إحنا بنستورد عملاءك وأصنافك، وإنت بتقارن.</p>
+          <a class="btn btn-primary" href="contact.html">ابدأ التجربة</a>
+          <a class="btn btn-ghost btn-sm" href="dashboard.html" style="background:transparent">شوف الديمو الأول</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">ف</span><span>فاتورة برو<small>Fatoora Pro</small></span></a>
+        <p style="margin-top:12px;max-width:34ch">نظام فواتير ومحاسبة للمشاريع الصغيرة في مصر. بالجنيه، وبالعربي.</p>
+      </div>
+      <div><h4>المنتج</h4><a href="features.html">المميزات</a><a href="#pricing">الأسعار</a><a href="dashboard.html">الديمو</a></div>
+      <div><h4>مصادر</h4><a href="features.html#vat">ضريبة القيمة المضافة</a><a href="features.html#einvoice">الفاتورة الإلكترونية</a><a href="contact.html">الدعم</a></div>
+      <div><h4>تواصل</h4><a href="tel:+201000987654" dir="ltr">0100 098 7654</a><a href="mailto:hello@fatoorapro.eg">hello@fatoorapro.eg</a><p>القاهرة الجديدة، التجمع الخامس</p></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 فاتورة برو — ديمو عرض من Nexora. الأرقام توضيحية.</span><span>صُنع في مصر</span></div>
+  </div>
+</footer>
+<script>
+(function(){var b=document.getElementById('menuBtn'),m=document.getElementById('mobileMenu');
+if(b&&m){b.addEventListener('click',function(){var o=m.classList.toggle('is-open');b.setAttribute('aria-expanded',o);});}
+var els=document.querySelectorAll('.reveal');
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('is-in')});return;}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('is-in');io.unobserve(x.target);}});},{threshold:.1});
+els.forEach(function(e){io.observe(e)});})();
+</script>
 </body>
 </html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة التحكم — ديمو | فاتورة برو</title>
+<meta name="description" content="ديمو لوحة تحكم فاتورة برو: فواتير الشهر، التحصيل، المتأخرات، وتقرير الإيراد الشهري.">
+<meta name="theme-color" content="#060B18">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2322C55E'/><path d='M11 9h10M11 14h10M11 19h6' stroke='%2306140A' stroke-width='2.4' stroke-linecap='round'/></svg>">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">ف</span><span>فاتورة برو<small>Fatoora Pro</small></span></a>
+    <nav class="nav-links"><a href="features.html">المميزات</a><a href="index.html#pricing">الأسعار</a><a href="dashboard.html" aria-current="page">الديمو</a><a href="contact.html">تواصل</a></nav>
+    <div class="nav-actions"><a class="btn btn-ghost btn-sm" href="index.html">رجوع للموقع</a></div>
+  </div>
+</header>
+<main class="section">
+  <div class="container">
+    <div style="margin-bottom:20px">
+      <span class="kicker"><i></i> ديمو — بيانات توضيحية</span>
+      <h1 style="font-size:clamp(1.6rem,1.3rem + 1.4vw,2.3rem);margin-top:12px">لوحة تحكم «شركة دلتا للتوريدات»</h1>
+      <p class="lead" style="margin-top:8px">دي الشاشة اللي بتفتح عليها كل يوم: فواتير الشهر، اللي اتحصّل، اللي متأخر، والمصروفات.</p>
+    </div>
+
+    <div class="app">
+      <aside class="app-side"><nav aria-label="أقسام النظام">
+        <a href="dashboard.html" aria-current="true">نظرة عامة</a>
+        <a href="#invoices">الفواتير</a>
+        <a href="#chart">الإيراد</a>
+        <a href="#clients">العملاء</a>
+        <a href="#vat">الضريبة</a>
+      </nav></aside>
+
+      <div class="app-main">
+        <div class="kpis">
+          <div class="kpi"><small>مبيعات ديسمبر</small><b>١٨٤٬٣٠٠</b><span class="d">+١٨٪ عن نوفمبر</span></div>
+          <div class="kpi"><small>محصّل</small><b>١٣٩٬٨٠٠</b><span class="d">٧٦٪ من المبيعات</span></div>
+          <div class="kpi"><small>متأخر</small><b>٢٩٬٤٠٠</b><span class="small" style="color:var(--amber)">٥ فواتير</span></div>
+          <div class="kpi"><small>ض.ق.م مستحقة</small><b>٢٢٬٦٠٨</b><span class="small muted">إقرار ديسمبر</span></div>
+        </div>
+
+        <section class="panel" id="invoices">
+          <h3>آخر ٦ فواتير</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>الفاتورة</th><th>العميل</th><th>التاريخ</th><th>الإجمالي</th><th>الحالة</th></tr></thead>
+              <tbody>
+                <tr><td class="n">INV-0418</td><td>شركة النور للتوريدات</td><td>١٩ ديسمبر</td><td class="n">١٩٬٥٢٠</td><td><span class="badge badge-ok">مدفوعة</span></td></tr>
+                <tr><td class="n">INV-0417</td><td>استوديو ريشة</td><td>١٧ ديسمبر</td><td class="n">٨٬٥٥٠</td><td><span class="badge badge-wait">مستحقة ٢٤/١٢</span></td></tr>
+                <tr><td class="n">INV-0416</td><td>أكاديمية سكيلز</td><td>١٥ ديسمبر</td><td class="n">١٢٬٣٠٠</td><td><span class="badge badge-ok">مدفوعة</span></td></tr>
+                <tr><td class="n">INV-0415</td><td>معرض لاڤيتا</td><td>١٢ ديسمبر</td><td class="n">٤٬٦٠٠</td><td><span class="badge badge-err">متأخرة ٩ أيام</span></td></tr>
+                <tr><td class="n">INV-0414</td><td>مكتب النجار للمحاسبة</td><td>١٠ ديسمبر</td><td class="n">٦٬٨٤٠</td><td><span class="badge badge-ok">مدفوعة</span></td></tr>
+                <tr><td class="n">INV-0413</td><td>شركة دلتا للخدمات</td><td>٨ ديسمبر</td><td class="n">٢٢٬٨٠٠</td><td><span class="badge badge-wait">مستحقة ٢٨/١٢</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <div class="grid grid-2">
+          <section class="panel" id="chart">
+            <h3>الإيراد آخر ٦ شهور (بالألف)</h3>
+            <div class="chart">
+              <div style="height:52%"><span>يوليو</span></div>
+              <div style="height:61%"><span>أغسطس</span></div>
+              <div style="height:58%"><span>سبتمبر</span></div>
+              <div style="height:74%"><span>أكتوبر</span></div>
+              <div style="height:82%"><span>نوفمبر</span></div>
+              <div style="height:97%"><span>ديسمبر</span></div>
+            </div>
+            <div class="legend"><span><i style="background:var(--green)"></i>إيراد محصّل</span><span><i style="background:var(--cyan)"></i>مستحق</span></div>
+          </section>
+          <section class="panel" id="clients">
+            <h3>أكبر ٤ عملاء</h3>
+            <div class="table-wrap" style="border:0">
+              <table style="min-width:0">
+                <tbody>
+                  <tr><td>شركة النور للتوريدات</td><td class="n">٥٨٬٢٠٠</td></tr>
+                  <tr><td>شركة دلتا للخدمات</td><td class="n">٤١٬٦٠٠</td></tr>
+                  <tr><td>أكاديمية سكيلز</td><td class="n">٢٧٬٣٠٠</td></tr>
+                  <tr><td>استوديو ريشة</td><td class="n">١٩٬٨٥٠</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+
+        <section class="panel" id="vat">
+          <h3>ملخص الإقرار — ديسمبر ٢٠٢٦</h3>
+          <div class="grid grid-3" style="margin-top:6px">
+            <div class="mini-kpi" style="background:rgba(255,255,255,.02);border:1px solid var(--line);border-radius:12px;padding:14px"><small style="font-size:.72rem;color:var(--ink-3)">ض. المخرجات</small><b class="num" style="display:block;font-size:1.15rem">٢٥٬٨٠٢</b></div>
+            <div class="mini-kpi" style="background:rgba(255,255,255,.02);border:1px solid var(--line);border-radius:12px;padding:14px"><small style="font-size:.72rem;color:var(--ink-3)">ض. المدخلات</small><b class="num" style="display:block;font-size:1.15rem">٣٬١٩٤</b></div>
+            <div class="mini-kpi" style="background:rgba(34,197,94,.08);border:1px solid rgba(34,197,94,.3);border-radius:12px;padding:14px"><small style="font-size:.72rem;color:var(--ink-3)">المستحق</small><b class="num" style="display:block;font-size:1.15rem;color:var(--green)">٢٢٬٦٠٨</b></div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-bottom" style="border:0;margin:0;padding:0"><span>© 2026 فاتورة برو — ديمو عرض من Nexora.</span><a href="index.html">رجوع للموقع</a></div>
+</footer>
+</body>
+</html>
