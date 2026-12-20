@@ -98,7 +98,7 @@ h3{font-size:clamp(1.15rem,1.05rem + .5vw,1.5rem)}
 .hero-seal .big{font-family:var(--font-head);font-size:clamp(2.4rem,2rem + 2vw,3.4rem);color:var(--gold-2);line-height:1}
 .hero-seal small{color:#9FADC8;font-size:.78rem;letter-spacing:.08em}
 .seal-row{display:flex;justify-content:space-between;gap:14px;border-top:1px solid rgba(201,164,92,.25);padding-top:12px;font-size:.85rem;color:#C9D2E4}
-.seal-row b{color:#fff;font-weight:700}
+.seal-row b{color:#fff;font-weight:700;font-size:1.02rem;font-variant-numeric:tabular-nums;letter-spacing:.02em}
 
 /* stat strip */
 .strip{background:var(--navy-deep);color:#DDE4F0}
@@ -209,3 +209,5 @@ h3{font-size:clamp(1.15rem,1.05rem + .5vw,1.5rem)}
   .site-header .nav-links a{padding-block:2px}
   .menu-toggle{display:none}
 }
+
+.num-lg{font-family:var(--font-body);font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.02em}
